@@ -22,3 +22,6 @@ _This is italics._
 
 - level 1
   - level 2
+
+- level 1
+  * level 2
