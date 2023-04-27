@@ -17,11 +17,11 @@ _This is italics._
 * This is level 1
 * This is level 1
 
-1. First item
-2. Second item
-
 - level 1
   - level 2
 
 - level 1
   * level 2
+
+1. First item
+1. Second item
