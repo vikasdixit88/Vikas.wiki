@@ -31,3 +31,8 @@ _This is italics._
    2. sub item2
 
 > Attach files by dragging and dropping, selecting or pasting them.
+
+
+***
+
+Attach files by dragging and dropping, selecting or pasting them.
