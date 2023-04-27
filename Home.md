@@ -5,3 +5,5 @@
 ### This is heading 3
 
 [Google Search Engine](http://www.google.com)
+
+![Details of symbols in a flowchart](basic-symbols-table.jpg)
